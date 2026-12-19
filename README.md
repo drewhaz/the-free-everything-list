@@ -1,6 +1,6 @@
 # The Free Everything List
 
-The Free Everything List is a web app that organizes hundreds of free tools, apps, and online resources into one searchable and easy-to-browse collection.
+The Free Everything List is a web app that organizes hundreds of free tools, apps, and online resources into one searchable and easy-to-browse collection. For anyone, anywhere, anytime.
 
 ## Features
 
@@ -14,6 +14,8 @@ The Free Everything List is a web app that organizes hundreds of free tools, app
 * HTML
 * CSS
 * JavaScript
+
+In assocation with Visual Studio Code 
 
 ## Purpose
 
